@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Storage
+storage/original/*
+!storage/original/.gitkeep
+storage/processed/*
+!storage/processed/.gitkeep
+storage/images/*
+!storage/images/.gitkeep
+storage/tables/*
+!storage/tables/.gitkeep
+storage/chroma_db/
+
+# PaddleOCR models (auto-downloaded)
+~/.paddleocr/
+inference/
+
+# OCR results (can be large)
+storage/processed/ocr_results.json
+
+# Logs
+logs/
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
